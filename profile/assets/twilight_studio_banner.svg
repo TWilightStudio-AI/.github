@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="TWilight Studio">
+<rect width="1200" height="360" fill="#100e0b"/>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#fff6da"/><stop offset=".12" stop-color="#f3bd5c" stop-opacity=".95"/><stop offset=".45" stop-color="#d6a24a" stop-opacity=".25"/><stop offset="1" stop-color="#d6a24a" stop-opacity="0"/></radialGradient></defs>
+<circle cx="1040" cy="90" r="300" fill="#2b2214" opacity=".55"/>
+<circle cx="1040" cy="90" r="296" fill="none" stroke="#e7b35a" stroke-width="3"/>
+<circle cx="1062" cy="72" r="246" fill="none" stroke="#8a6b37" stroke-width="1.5" opacity=".7"/>
+<circle cx="757" cy="152" r="110" fill="url(#g)"/>
+<g font-family="'Segoe UI','Microsoft JhengHei',Arial,sans-serif">
+<circle cx="89" cy="76" r="14" fill="none" stroke="#d6a24a" stroke-width="3"/><circle cx="99" cy="66" r="4" fill="#f1ebe0"/>
+<text x="118" y="84" font-size="20" font-weight="700" letter-spacing="7" fill="#d6a24a">OPEN MODELS &amp; TOOLS</text>
+<text x="72" y="184" font-size="84" font-weight="700" fill="#f1ebe0"><tspan fill="#d6a24a">TW</tspan>ilight Studio</text>
+<text x="74" y="240" font-size="25" fill="#c9c1b0">Local-First AI Models, Autonomous Agents &amp; Post-Production Tooling</text>
+<text x="74" y="280" font-size="23" fill="#9b9383">本地優先 AI 模型、自主代理與影視後製開源工具鏈</text>
+</g></svg>
