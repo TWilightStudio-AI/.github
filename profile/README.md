@@ -12,7 +12,7 @@ We build tools that run on your own machine: models, agents, and the unglamorous
 
 | Flagship 旗艦 | What it does ／ 做什麼 |
 |---|---|
-| [**`Cosmos-HUB`**](https://github.com/TWilightStudio-AI/Cosmos-HUB) | Find any file on any machine or unplugged drive in milliseconds, with read-only MCP servers for your disks and Obsidian vault.<br>跨多機、連拔掉的離線硬碟都能毫秒秒搜，硬碟索引與 Obsidian 筆記庫雙唯讀 MCP。 |
+| [**`Obsidian-Cosmos-HUB`**](https://github.com/TWilightStudio-AI/Obsidian-Cosmos-HUB) | An Obsidian knowledge base for your projects, machines and drives, plus instant search across every disk, even unplugged ones.<br>用 Obsidian 知識庫記住專案、電腦和硬碟，再加上全硬碟秒搜，拔下來的硬碟也查得到。 |
 | [**`Google-Cosmos-HUB`**](https://github.com/TWilightStudio-AI/Google-Cosmos-HUB) | Put your browser, cloud GPUs and Mac to work: off-screen real Chrome, multi-account headless Colab MCP, macOS Gemini.app bridge.<br>讓瀏覽器、雲端 GPU 和 Mac 一起替代理工作：螢幕外正版 Chrome、多帳號無頭 Colab MCP、macOS Gemini 橋接。 |
 
 ## Models on HuggingFace ／ 開源大模型
